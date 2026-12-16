@@ -1,0 +1,6 @@
+LOCAL_VALIDATION.json
+MEASURED_STATUS.md
+README_*.md
+results/*/image_lab
+__pycache__/
+.DS_Store

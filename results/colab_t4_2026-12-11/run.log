@@ -1,0 +1,7 @@
+PASS HOST: hand oracles, invalid dimensions, 200 mapping simulations (not a GPU test)
+GPU: Tesla T4, compute 7.5
+PASS GPU: 84 pipeline cases + 21 raw tile cases
+BENCH completed 1921x1081
+BENCH completed 2048x2048
+BENCH completed 4096x4096
+PASS: correctness + benchmark; CSV complete
