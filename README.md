@@ -30,3 +30,4 @@ The recorded run used the same code with Chinese comments; comments were later t
 
 ## Reproduce
 Open `CUDA_Image_Processing_Lab.ipynb` in a Colab GPU runtime, or run `python run_colab.py` from this directory on a machine with `nvcc` and `nvidia-smi`. It compiles `image_lab.cu`, runs the tests and benchmark, and writes logs, raw samples and `summary.json` under `results/`.
+
